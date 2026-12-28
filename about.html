@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Muzha Animation Studio</title>
+  <meta name="description" content="Learn about Muzha Animation's story, creative philosophy, 3D production pipeline pillars, and frequently asked questions about studio collaborations.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='4' fill='%23F6F5F2'/%3E%3Crect x='3' y='5' width='12' height='12' stroke='%231F2933' stroke-width='2'/%3E%3Crect x='9' y='7' width='12' height='12' stroke='%23C86D51' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Muzha Animation Home">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="4" width="14" height="14" stroke="currentColor" stroke-width="1.75"/>
+          <rect x="8" y="6" width="14" height="14" stroke="#C86D51" stroke-width="1.75"/>
+        </svg>
+        <span>Muzha Animation</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="menu-toggle-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="about.html" aria-current="page">About</a>
+        <a class="nav-link" href="works.html">Works</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro">
+      <div class="container">
+        <span class="eyebrow">About the Studio</span>
+        <h1 class="page-title">Observation first, rendered second.</h1>
+        <p class="page-lead">Named after the misty hillside district in southern Taipei, Muzha Animation approaches digital imagery with the patience of architectural photography and handmade animation.</p>
+      </div>
+    </section>
+
+    <!-- Studio Story & Philosophy -->
+    <section class="section">
+      <div class="container">
+        <div class="about-split">
+          <div class="editorial-prose">
+            <span class="eyebrow">Philosophy</span>
+            <h2 class="section-title" style="margin-bottom: 20px;">Restraint gives digital scenes weight.</h2>
+            <p>
+              Founded as an independent creative practice in Taipei, Muzha Animation focuses on the quiet craft beneath memorable imagery: how overcast light settles across weathered cedar, how fabric folds when a courier turns a corner in the rain, and how a single lingering frame can carry more mood than rapid cuts.
+            </p>
+            <p>
+              Rather than chasing visual spectacle, we build durable assets with clear silhouettes, disciplined shader calibration, and physically coherent lighting. This makes our work equally at home inside indie game engines, festival shorts, museum projections, and editorial motion pieces.
+            </p>
+            <p>
+              We keep our studio intentionally small so every collaborator works directly with the artists shaping geometry, lighting, rigging, and final grade.
+            </p>
+
+            <div class="studio-facts">
+              <div>
+                <div class="studio-fact-value">Taipei</div>
+                <div class="studio-fact-label">Muzha, Wenshan District</div>
+              </div>
+              <div>
+                <div class="studio-fact-value">4 Stages</div>
+                <div class="studio-fact-label">Unified lookdev-to-edit pipeline</div>
+              </div>
+              <div>
+                <div class="studio-fact-value">Remote-Ready</div>
+                <div class="studio-fact-label">Global &amp; local collaborations</div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="about-plate">
+            <img
+              src="img/about-lighting-plate.jpg"
+              alt="Detailed lighting study of cedar slats, warm floor lanterns, raw concrete, and rain-wet slate stone beside tea bushes"
+              width="700"
+              height="525"
+            >
+            <figcaption>Material &amp; roughness calibration plate from <em>Dusk Tea Pavilion</em> — testing wet slate specular breakup against diffused amber bounce light.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Pipeline / Workflow Pillars -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-header section-header--stacked">
+          <span class="eyebrow">Workflow</span>
+          <h2 class="section-title">Core pipeline pillars</h2>
+          <p class="section-lead">Every commission follows a transparent four-pillar structure with milestone reviews at key visual checkpoints so creative decisions stay clear and predictable.</p>
+        </div>
+
+        <div class="pipeline-grid">
+          <article class="pipeline-card">
+            <div class="pipeline-top">
+              <span class="pipeline-num">PILLAR 01</span>
+            </div>
+            <h3 class="pipeline-title">Lookdev</h3>
+            <p class="pipeline-desc">We define the tactile grammar of a project—surface wear, matte clay roughness, woven cloth response, and subtle subsurface scattering—before full scene lighting begins.</p>
+            <p class="pipeline-tools">Deliverables: <span>Material sheets, neutral shader turntables, PBR texture maps</span></p>
+          </article>
+
+          <article class="pipeline-card">
+            <div class="pipeline-top">
+              <span class="pipeline-num">PILLAR 02</span>
+            </div>
+            <h3 class="pipeline-title">Lighting</h3>
+            <p class="pipeline-desc">Color keys and volumetric studies translate script mood into physical light ratios. We balance cool atmospheric depth with restrained warm accents to guide the viewer's eye.</p>
+            <p class="pipeline-tools">Deliverables: <span>Color scripts, key-shot lighting plates, layered AOV passes</span></p>
+          </article>
+
+          <article class="pipeline-card">
+            <div class="pipeline-top">
+              <span class="pipeline-num">PILLAR 03</span>
+            </div>
+            <h3 class="pipeline-title">Rigging</h3>
+            <p class="pipeline-desc">Characters and hero props are equipped with clean topology, dependable weight painting, and intuitive animator-friendly controls tailored for expressive yet subtle performance.</p>
+            <p class="pipeline-tools">Deliverables: <span>FK/IK body &amp; prop rigs, facial blendshapes, deformation tests</span></p>
+          </article>
+
+          <article class="pipeline-card">
+            <div class="pipeline-top">
+              <span class="pipeline-num">PILLAR 04</span>
+            </div>
+            <h3 class="pipeline-title">Editing</h3>
+            <p class="pipeline-desc">Compositing, pacing, sound-cue timing, and film-inspired color grading bring individual renders together as one cohesive sequence ready for broadcast, web, or exhibition.</p>
+            <p class="pipeline-tools">Deliverables: <span>Final graded masters, clean plates, loop-ready MP4 / ProRes</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section">
+      <div class="container">
+        <div class="faq-layout">
+          <div>
+            <span class="eyebrow">FAQ</span>
+            <h2 class="section-title">Common questions</h2>
+            <p class="section-lead">Helpful notes on scheduling, deliverables, and how we work with studios, indie creators, and campus partners.</p>
+          </div>
+
+          <div class="faq-list" id="faq-accordion">
+            <div class="faq-item is-open">
+              <h3>
+                <button
+                  class="faq-trigger"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="faq-panel-1"
+                  id="faq-trigger-1"
+                >
+                  <span>What types of projects does Muzha Animation take on?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
+                <div class="faq-panel-inner">
+                  <p>We collaborate on 3D environments, atmospheric lookdev and lighting sequences, stylized character creation, rigging, and short-form motion pieces (title sequences, exhibition loops, and narrative teasers).</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button
+                  class="faq-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-2"
+                  id="faq-trigger-2"
+                >
+                  <span>What is a typical project timeline?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2">
+                <div class="faq-panel-inner">
+                  <p>Focused lighting plates or single character lookdev studies usually span 2 to 4 weeks. Full environment scenes or 30–90 second animated motion pieces typically take 6 to 10 weeks, with scheduled check-ins at blockout, lookdev, and final composite stages.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button
+                  class="faq-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-3"
+                  id="faq-trigger-3"
+                >
+                  <span>Do you work remotely with international teams?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3">
+                <div class="faq-panel-inner">
+                  <p>Yes. Based in Taipei (UTC+8), we regularly collaborate asynchronously across Asia, Europe, and North America using clear written review notes, frame-stamped stills, and structured asset handoffs.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button
+                  class="faq-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-4"
+                  id="faq-trigger-4"
+                >
+                  <span>Which formats and tools do you deliver?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4">
+                <div class="faq-panel-inner">
+                  <p>Depending on your pipeline, we deliver clean Blender or USD scenes, FBX/glTF assets with packed PBR textures for Unreal or Unity, multi-layer EXR lighting passes, and graded ProRes or H.264 masters.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button
+                  class="faq-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-panel-5"
+                  id="faq-trigger-5"
+                >
+                  <span>Are you open to indie, exhibition, or student collaborations?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-trigger-5">
+                <div class="faq-panel-inner">
+                  <p>We reserve select slots each season for independent film teams, art curators, and campus partnerships. Reach out through the contact page with your project concept and target exhibition date so we can suggest a realistic scope.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight section--bordered">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <span class="eyebrow">Work Together</span>
+            <h2 class="cta-band-title">Have a script, concept board, or world to shape?</h2>
+            <p class="cta-band-text">Let's review your references and map out the right visual scope for your next release.</p>
+          </div>
+          <div class="cta-band-actions">
+            <a class="btn btn--accent" href="contact.html">Contact the Studio</a>
+            <span class="cta-band-note">Direct response from our team</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="2" y="4" width="14" height="14" stroke="currentColor" stroke-width="1.75"/>
+              <rect x="8" y="6" width="14" height="14" stroke="#C86D51" stroke-width="1.75"/>
+            </svg>
+            <span>Muzha Animation</span>
+          </a>
+          <p class="footer-tagline">Digital animation and visual storytelling rooted in calm composition, natural light, and tactile 3D craft.</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Studio</a></li>
+            <li><a href="works.html">Selected Works</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h2 class="footer-heading">Contact</h2>
+          <p><a href="mailto:studio@muzha-animation.tw">studio@muzha-animation.tw</a></p>
+          <p>Muzha, Wenshan District, Taipei</p>
+          <p>Open for remote &amp; local collaborations</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Muzha Animation. All rights reserved.</p>
+        <p>Static Portfolio Edition &middot; Taipei, Taiwan</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
