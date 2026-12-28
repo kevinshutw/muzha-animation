@@ -87,7 +87,7 @@
       });
 
       if (worksCount) {
-        const noun = visibleCount === 1 ? 'project' : 'projects';
+        const noun = totalCount === 1 ? 'project' : 'projects';
         worksCount.textContent = `Showing ${visibleCount} of ${totalCount} ${noun}`;
       }
     };
